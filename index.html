@@ -143,7 +143,15 @@ p{margin:0}
 .bi{overflow:hidden;position:relative}
 .band img{width:100%;height:100%;object-fit:cover}
 .band .b1{object-position:50% 18%}
-.band .b2{object-position:50% 100%;transform:scale(2.4);transform-origin:50% 88%}
+.bq{position:relative;overflow:hidden;background:var(--mist);display:flex;flex-direction:column;justify-content:center;gap:14px;padding:48px clamp(24px,4vw,56px)}
+.bq .giant{font-size:clamp(90px,10vw,150px);opacity:.1;top:auto;bottom:-.12em;left:auto;right:-.05em;transform:none}
+.bq small{position:relative;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+.bq p{position:relative;font:400 clamp(24px,2.4vw,32px)/1.25 var(--serif);color:var(--dark);max-width:300px}
+.bq span.loc{position:relative;font-size:13px;color:#6E5C69}
+.cons,.faq,.cont{position:relative;overflow:hidden}
+.cons>.wrap,.faq>.wrap,.cont>.wrap{position:relative}
+.giant.top{top:40px;transform:translateX(-50%)}
+.faq .giant{color:var(--accent-l);opacity:.07}
 .hours{background:var(--accent);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:48px clamp(24px,4vw,56px);text-align:center}
 .hours h2{color:#fff;font-size:clamp(30px,3vw,40px)}
 .hours p{font-size:15px;line-height:1.7}
@@ -255,7 +263,9 @@ dialog::backdrop{background:rgba(46,35,51,.6);backdrop-filter:blur(3px)}
   .dash{columns:1}
   .band{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .band .hours{grid-column:1/-1;grid-row:1}
-  .band .bi{height:220px}
+  .band .bi{height:300px;grid-column:1/-1}
+  .band .bq{display:none}
+  .giant.top{font-size:17vw;top:56px}
   .faq{padding:80px 0}
   .ctrl{display:none}
   .q{flex-basis:88%}
@@ -354,6 +364,7 @@ dialog::backdrop{background:rgba(46,35,51,.6);backdrop-filter:blur(3px)}
 
 <!-- COMO É A CONSULTA -->
 <section class="cons" id="consulta">
+  <span class="giant top" aria-hidden="true">consulta</span>
   <div class="wrap">
     <div class="head">
       <h2 class="r">Como é a consulta</h2>
@@ -383,11 +394,17 @@ dialog::backdrop{background:rgba(46,35,51,.6);backdrop-filter:blur(3px)}
     <p>Segunda a sexta<br>8h às 12h e 14h às 18h</p>
     <p>Sábados<br>plantão agendado</p>
   </div>
-  <div class="bi"><img class="b2" src="gabriela.webp" alt="Detalhe da renda da blusa branca da médica"></div>
+  <div class="bq">
+    <span class="giant" aria-hidden="true">infância</span>
+    <small>Pediatria e Neonatologia</small>
+    <p>Bebês e crianças, desde os primeiros dias de vida.</p>
+    <span class="loc">Açailândia · MA</span>
+  </div>
 </section>
 
 <!-- DÚVIDAS -->
 <section class="faq" id="duvidas">
+  <span class="giant top" aria-hidden="true">dúvidas</span>
   <div class="wrap">
     <div class="head">
       <h2 class="r" style="color:#fff">Dúvidas antes de agendar</h2>
@@ -403,6 +420,7 @@ dialog::backdrop{background:rgba(46,35,51,.6);backdrop-filter:blur(3px)}
 
 <!-- CONTATO -->
 <section class="cont" id="contato">
+  <span class="giant top" aria-hidden="true">Açailândia</span>
   <div class="wrap">
     <h2 class="r" style="margin-bottom:40px">Atendimento e horários</h2>
     <div class="c2">
