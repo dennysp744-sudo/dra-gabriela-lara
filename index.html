@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Gabriela Lara · Pediatra em Açailândia</title>
+<meta name="claude:search" content="Site de página única de uma pediatra e neonatologista, em estilo editorial elegante, com fotos da médica, lista de atendimentos, etapas da consulta, perguntas frequentes e horários. Os botões abrem o WhatsApp para agendar. Tons ameixa, lilás e rosa antigo, títulos serifados finos. Landing page médica, site de consultório pediátrico.">
+<meta name="description" content="Dra. Gabriela Lara, pediatra e neonatologista em Açailândia/MA. Consultas com hora marcada na MedClinic São Lucas, com tempo para examinar seu filho com calma. Agende pelo WhatsApp.">
+<meta property="og:title" content="Dra. Gabriela Lara · Pediatra e neonatologista em Açailândia">
+<meta property="og:description" content="Consultas com hora marcada, com tempo para examinar seu filho com calma e responder às suas perguntas. Agende pelo WhatsApp.">
+<meta property="og:image" content="gabriela.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2E2333">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --dark:#2E2333;      /* dominante */
+  --dark2:#3A2D40;
+  --paper:#FBF8FA;     /* apoio */
+  --mist:#F4EDF1;
+  --accent:#96627F;    /* destaque */
+  --accent-l:#D9B3C6;
+  --ink:#2E2333;
+  --soft:#6B5D69;
+  --line:rgba(150,98,127,.28);
+  --line-d:rgba(217,179,198,.28);
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Poppins',system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.75 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0;letter-spacing:0}
+h2{font-size:clamp(30px,3.6vw,42px)}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
+.muted{color:var(--soft)}
+.small{font-size:13px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border-radius:3px;background:var(--accent);color:#fff;font:500 13px/1 var(--sans);letter-spacing:.08em;text-decoration:none;box-shadow:0 14px 30px -16px rgba(46,35,51,.75);transition:transform .25s ease,background-color .25s ease;white-space:nowrap;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);background:#87566F}
+.btn.light{background:#F6E7EE;color:var(--dark)}
+.btn.light:hover{background:#fff}
+.btn.line{background:transparent;color:inherit;border:1px solid currentColor;box-shadow:none}
+
+/* barra fixa */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background-color .35s ease,color .35s ease,box-shadow .35s ease;color:var(--dark)}
+.nav .wrap{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nav.on{background:rgba(46,35,51,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#F6EEF2;box-shadow:0 10px 30px -20px rgba(0,0,0,.6)}
+.brand{font:400 25px/1.1 var(--serif);text-decoration:none;white-space:nowrap;flex:none}
+.links{display:flex;gap:28px;font-size:13px}
+.links a{text-decoration:none;opacity:.85;padding:10px 0}
+.links a:hover{opacity:1}
+.nav .btn{min-height:44px;padding:0 20px;flex:none}
+.m{display:none}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:var(--mist);overflow:hidden;display:flex;flex-direction:column}
+.himg{position:absolute;top:0;right:0;bottom:0;width:58%}
+.himg img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 38%);mask-image:linear-gradient(to right,transparent 0,#000 38%)}
+.hero>.wrap{width:100%}
+.htxt{position:relative;flex:1;display:flex;align-items:center;padding-top:120px;padding-bottom:40px}
+.col{max-width:420px;display:flex;flex-direction:column;gap:22px}
+.pre{font:400 22px/1 var(--serif);color:var(--accent)}
+.hero h1{font-size:clamp(46px,7.4vw,84px);font-weight:300;line-height:.98;margin-top:-10px}
+.claim{font-weight:600;font-size:17px;line-height:1.55;padding-left:18px;border-left:1px solid var(--accent)}
+.sub{color:var(--soft);font-size:14px}
+.col .btn{align-self:flex-start;margin-top:6px}
+.hbase{position:relative;display:flex;justify-content:flex-start;align-items:center;gap:24px 40px;flex-wrap:wrap;padding-top:22px;padding-bottom:58px}
+.who{display:flex;align-items:center;gap:14px;font-size:13px;line-height:1.5;color:var(--soft)}
+.who img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:1px solid var(--line)}
+.facts{display:flex;gap:0;background:rgba(251,248,250,.78);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:3px}
+.facts div{padding:12px 22px;display:flex;flex-direction:column;line-height:1.4}
+.facts div+div{border-left:1px solid var(--line)}
+.facts b{font-weight:500;font-size:14px}
+.facts span{font-size:13px;color:var(--soft)}
+.tab{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:76px;height:38px;background:var(--paper);border-radius:38px 38px 0 0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;color:var(--accent)}
+.tab svg{transition:transform .3s ease}.tab:hover svg{transform:translateY(3px)}
+
+/* atendimentos */
+.serv{padding:110px 0 150px;text-align:center}
+.serv p.muted{max-width:480px;margin:14px auto 0}
+.chips{list-style:none;padding:0;margin:44px auto 0;max-width:900px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.chips li{border:1px solid var(--line);border-radius:3px;padding:12px 20px;font-size:14px;background:#fff;transition:transform .25s ease,border-color .25s ease}
+.chips li:hover{transform:translateY(-3px);border-color:var(--accent)}
+
+/* propósito (sobreposto) */
+.prop{position:relative;overflow:hidden;background:linear-gradient(to bottom,var(--paper) 0,var(--paper) 50%,var(--dark) 50%);padding:0 0 10px}
+.giant{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:300 clamp(120px,22vw,320px)/1 var(--serif);color:var(--accent);opacity:.06;white-space:nowrap;pointer-events:none;user-select:none}
+.pbox{position:relative;max-width:880px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:3px;padding:clamp(36px,5vw,64px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px;align-items:start;box-shadow:0 40px 80px -50px rgba(46,35,51,.55)}
+.pbox p{font-size:16px;line-height:1.8}
+.pbox .btn{margin-top:26px}
+
+/* sobre */
+.sobre{overflow:hidden;background:var(--dark);color:#EFE4EA;padding:110px 0 120px}
+.sobre .muted{color:#BFAFBA}
+.s3{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hello span{display:block;font:300 22px/1.2 var(--serif);color:var(--accent-l)}
+.hello h2{font-size:clamp(38px,4.4vw,56px);font-weight:300;color:#fff;margin-top:8px}
+.oval{position:relative;padding:22px}
+.oval img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 22%;border-radius:50%}
+.oval svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.oval ellipse{fill:none;stroke:var(--accent-l);stroke-width:1;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.4s ease .3s}
+.oval.in ellipse{stroke-dashoffset:0}
+.bio{display:flex;flex-direction:column;gap:16px;font-size:15px}
+.bio q{font:400 21px/1.4 var(--serif);color:#fff;quotes:"“" "”"}
+.pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:90px;border-top:1px solid var(--line-d);padding-top:40px}
+.pil div{padding:0 26px;display:flex;flex-direction:column;gap:10px}
+.pil div:first-child{padding-left:0}
+.pil div+div{border-left:1px solid var(--line-d)}
+.pil h3{font:400 24px/1.2 var(--serif);color:#fff}
+.pil p{font-size:14px;color:#C9BBC4}
+.pil svg{color:var(--accent-l)}
+.scta{margin-top:56px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}
+
+/* consulta */
+.cons{padding:120px 0 40px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.head p{max-width:420px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:0}
+.steps li{border:1px solid var(--line);border-radius:3px;background:#fff;padding:30px 26px;display:flex;flex-direction:column;gap:12px}
+.steps small{font-size:12px;color:var(--accent);letter-spacing:.04em}
+.steps h3{font-size:26px}
+.steps p{font-size:14px;color:var(--soft)}
+.after{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;border-top:1px solid var(--line);padding-top:30px}
+.after p{font:400 24px/1.3 var(--serif)}
+
+.levar{padding:90px 0 120px}
+.lv{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
+.dash{list-style:none;padding:0;margin:0;columns:2;column-gap:40px}
+.dash li{break-inside:avoid;position:relative;padding:12px 0 12px 26px;border-bottom:1px solid var(--line);font-size:15px}
+.dash li::before{content:"";position:absolute;left:0;top:25px;width:12px;height:1px;background:var(--accent)}
+
+/* faixa de horários */
+.band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);min-height:360px}
+.bi{overflow:hidden;position:relative}
+.band img{width:100%;height:100%;object-fit:cover}
+.band .b1{object-position:50% 18%}
+.band .b2{object-position:50% 100%;transform:scale(2.4);transform-origin:50% 88%}
+.hours{background:var(--accent);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:48px clamp(24px,4vw,56px);text-align:center}
+.hours h2{color:#fff;font-size:clamp(30px,3vw,40px)}
+.hours p{font-size:15px;line-height:1.7}
+.hours .sep{width:40px;height:1px;background:rgba(255,255,255,.6);margin:0 auto}
+
+/* dúvidas */
+.faq{background:var(--dark);color:#EFE4EA;padding:110px 0}
+.faq .muted{color:#BFAFBA}
+.ctrl{display:flex;gap:10px}
+.ctrl button{width:46px;height:46px;border-radius:3px;border:1px solid var(--line-d);background:transparent;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.ctrl button:hover{border-color:var(--accent-l)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.rail::-webkit-scrollbar{height:4px}.rail::-webkit-scrollbar-thumb{background:var(--line-d)}
+.q{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start;border:1px solid var(--line-d);border-radius:3px;padding:30px 28px;display:flex;flex-direction:column;gap:14px;background:var(--dark2)}
+.q h3{font-size:25px;color:#fff;line-height:1.2}
+.q p{font-size:14px;color:#D2C4CD}
+.fend{margin-top:48px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;border-top:1px solid var(--line-d);padding-top:30px}
+.fend p{font:400 24px/1.3 var(--serif);color:#fff}
+
+/* contato */
+.cont{padding:110px 0 90px}
+.c2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:start}
+.map{border:1px solid var(--line);border-radius:3px;overflow:hidden;background:#fff}
+.map svg{display:block;width:100%;height:auto}
+.info{display:flex;flex-direction:column;gap:24px}
+.info dl{margin:0;display:grid;gap:18px}
+.info dt{font-size:13px;color:var(--accent)}
+.info dd{margin:2px 0 0;font-size:15px}
+.lk{display:flex;flex-wrap:wrap;gap:10px}
+.lk a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:3px;text-decoration:none;font-size:14px;background:#fff}
+.lk a:hover{border-color:var(--accent)}
+.alert{border-left:1px solid var(--accent);padding:4px 0 4px 18px;font-size:14px;color:var(--soft)}
+
+footer{background:var(--dark);color:#CDBFC8;padding:36px 0}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.fid{display:flex;align-items:center;gap:14px;font-size:13px;line-height:1.5}
+.fid img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 25%}
+.fid b{display:block;font:400 20px/1.2 var(--serif);color:#fff}
+.soc{display:flex;align-items:center;gap:8px}
+.soc a{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line-d);border-radius:3px;color:#fff}
+.soc button{min-height:44px;padding:0 14px;border:1px solid var(--line-d);border-radius:3px;background:transparent;color:#CDBFC8;font:400 13px var(--sans);cursor:pointer}
+
+/* recepção */
+dialog{border:0;padding:0;width:min(760px,94vw);max-height:92vh;border-radius:3px;background:var(--paper);color:var(--ink);box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(46,35,51,.6);backdrop-filter:blur(3px)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:30px}
+.db{padding:26px;display:flex;flex-direction:column;gap:18px}
+.db label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--soft)}
+.db input,.db select{font:400 16px var(--sans);color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:3px;min-height:46px;padding:0 12px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line)}
+.tabs button{background:none;border:0;border-bottom:1px solid transparent;margin-bottom:-1px;padding:12px 4px;margin-right:14px;font:500 14px var(--sans);color:var(--soft);cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.msg{white-space:pre-line;background:#E9F1E6;border-radius:3px;padding:18px;font-size:14px;line-height:1.6;color:#233024}
+.x{width:44px;height:44px;border:1px solid var(--line);border-radius:3px;background:transparent;cursor:pointer;font-size:20px;color:var(--ink)}
+.err{color:#9A3B5C;font-size:14px}
+[hidden]{display:none !important}
+
+/* movimento */
+.js .r{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease;transition-delay:var(--d,0s)}
+.js .r.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .r{opacity:1;transform:none;transition:none}
+  .oval ellipse{stroke-dashoffset:0;transition:none}
+  .btn,.chips li,.tab svg,.nav{transition:none}
+  .btn:hover,.chips li:hover{transform:none}
+}
+
+/* tablet */
+@media (max-width:1020px){
+  .links{display:none}
+  .s3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .bio{grid-column:1/-1}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .q{flex-basis:calc((100% - 18px)/2)}
+}
+/* celular */
+@media (max-width:720px){
+  body{font-size:14px}
+  .nav{background:rgba(251,248,250,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+  .nav.on{background:rgba(46,35,51,.9)}
+  .nav .wrap{height:64px}
+  .hero{padding-top:64px}
+  .brand{font-size:21px}
+  .d{display:none}.m{display:inline}
+  .nav .btn{min-height:42px;padding:0 16px}
+  .hero{min-height:0}
+  .himg{position:relative;width:100%;height:60svh;min-height:380px}
+  .himg img{object-position:50% 15%;-webkit-mask-image:linear-gradient(to bottom,#000 45%,transparent 92%);mask-image:linear-gradient(to bottom,#000 45%,transparent 92%)}
+  .htxt{padding-top:0;margin-top:-80px}
+  .col{max-width:none}
+  .hbase{flex-direction:column;align-items:flex-start;padding-bottom:64px}
+  .facts{width:100%}
+  .facts div{flex:1;padding:12px 16px}
+  .serv{padding:80px 0 120px}
+  .pbox{grid-template-columns:minmax(0,1fr);gap:18px}
+  .sobre{padding:80px 0}
+  .s3{grid-template-columns:minmax(0,1fr)}
+  .oval{max-width:300px;margin:0 auto}
+  .pil{grid-template-columns:minmax(0,1fr);margin-top:56px;padding-top:8px}
+  .pil div{padding:24px 0 !important;border-left:0 !important}
+  .pil div+div{border-top:1px solid var(--line-d)}
+  .cons{padding:80px 0 30px}
+  .steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px}
+  .steps li{flex:0 0 88%;scroll-snap-align:start}
+  .lv{grid-template-columns:minmax(0,1fr);gap:24px}
+  .dash{columns:1}
+  .band{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .band .hours{grid-column:1/-1;grid-row:1}
+  .band .bi{height:220px}
+  .faq{padding:80px 0}
+  .ctrl{display:none}
+  .q{flex-basis:88%}
+  .c2{grid-template-columns:minmax(0,1fr);gap:32px}
+  .cont{padding:80px 0 60px}
+  .g2{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#topo">Dra. Gabriela Lara</a>
+    <nav class="links" aria-label="Seções">
+      <a href="#atendimentos">Atendimentos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#consulta">Consulta</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" data-wa href="#contato"><span class="d">AGENDAR PARA MEU FILHO</span><span class="m">AGENDAR</span></a>
+  </div>
+</header>
+
+<main>
+<!-- HERO: um foco -->
+<section class="hero" id="topo">
+  <div class="himg"><img src="gabriela.webp" alt="Dra. Gabriela Lara sorrindo, de blusa branca de renda, em um consultório claro" fetchpriority="high"></div>
+  <div class="wrap htxt">
+    <div class="col">
+      <span class="pre r" style="--d:.05s">Dra.</span>
+      <h1 class="r" style="--d:.15s">Gabriela Lara</h1>
+      <p class="claim r" style="--d:.3s">Tempo para examinar seu filho com calma e responder a todas as suas perguntas.</p>
+      <p class="sub r" style="--d:.45s">Pediatria e neonatologia com hora marcada, no centro de Açailândia.</p>
+      <a class="btn r" style="--d:.6s" data-wa href="#contato">AGENDAR PARA MEU FILHO</a>
+    </div>
+  </div>
+  <div class="wrap hbase r" style="--d:.8s">
+    <div class="who"><img src="gabriela.webp" alt=""><span>CRM-MA 7773 · RQE 5632/6808<br>Açailândia/MA</span></div>
+    <div class="facts">
+      <div><b>No consultório</b><span>com hora marcada</span></div>
+      <div><b>Aos sábados</b><span>plantão agendado</span></div>
+    </div>
+  </div>
+  <a class="tab" href="#atendimentos" aria-label="Ir para os atendimentos"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+</section>
+
+<!-- ATENDIMENTOS -->
+<section class="serv" id="atendimentos">
+  <div class="wrap">
+    <h2 class="r">Como posso ajudar</h2>
+    <p class="muted r" style="--d:.1s">Do primeiro dia de vida à fase das perguntas.</p>
+    <ul class="chips" id="chips"></ul>
+  </div>
+</section>
+
+<!-- PROPÓSITO: metade claro, metade escuro -->
+<section class="prop" aria-label="Propósito">
+  <span class="giant" aria-hidden="true">cuidado</span>
+  <div class="wrap">
+    <div class="pbox r">
+      <h2>Um propósito claro</h2>
+      <div>
+        <p>Cuidar de bebês e crianças desde os primeiros dias de vida, com consultas sem pressa: examinar com calma, explicar cada passo e deixar a família segura para cuidar em casa.</p>
+        <a class="btn" data-wa href="#contato">AGENDAR PARA MEU FILHO</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="wrap">
+    <div class="s3">
+      <div class="hello r"><span>Muito prazer, sou a</span><h2>Gabriela Lara</h2></div>
+      <div class="oval r" id="oval">
+        <img src="gabriela.webp" alt="Retrato da Dra. Gabriela Lara">
+        <svg viewBox="0 0 300 420" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="150" cy="210" rx="160" ry="196" transform="rotate(-9 150 210)" pathLength="1"/></svg>
+      </div>
+      <div class="bio r" style="--d:.15s">
+        <p>Sou pediatra e neonatologista. Acompanho bebês e crianças desde os primeiros dias de vida, no consultório da MedClinic São Lucas, no centro de Açailândia.</p>
+        <p>Atendo com hora marcada porque gosto de consultas sem pressa: dá tempo de conversar, examinar com calma e explicar o que estou vendo. Sigo as orientações da Sociedade Brasileira de Pediatria.</p>
+        <p class="muted">Mãe, pai ou responsável participam de toda a consulta, e quem também cuida da criança pode vir junto.</p>
+        <q>Tem consultas que terminam na sala, mas continuam comigo pelo resto do dia.</q>
+      </div>
+    </div>
+    <div class="pil" id="pil"></div>
+    <div class="scta r">
+      <a class="btn light" data-wa href="#contato">AGENDAR PARA MEU FILHO</a>
+      <span class="muted small">CRM-MA 7773 · RQE 5632/6808</span>
+    </div>
+  </div>
+</section>
+
+<!-- COMO É A CONSULTA -->
+<section class="cons" id="consulta">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="r">Como é a consulta</h2>
+      <p class="muted r">Presencial, no consultório, com hora marcada.</p>
+    </div>
+    <ol class="steps" id="steps"></ol>
+    <div class="after r">
+      <p>Escolha o dia e o horário que funcionam para vocês.</p>
+      <a class="btn" data-wa href="#contato">AGENDAR PARA MEU FILHO</a>
+    </div>
+  </div>
+</section>
+
+<section class="levar">
+  <div class="wrap lv">
+    <div class="r"><h2>O que levar</h2><p class="muted" style="margin-top:12px">Separe na véspera, para chegar tranquilo.</p></div>
+    <ul class="dash r" id="levar"></ul>
+  </div>
+</section>
+
+<!-- FAIXA DE HORÁRIOS -->
+<section class="band" aria-label="Horários de atendimento">
+  <div class="bi"><img class="b1" src="gabriela.webp" alt="Dra. Gabriela Lara sorrindo"></div>
+  <div class="hours">
+    <h2>Horários</h2>
+    <span class="sep"></span>
+    <p>Segunda a sexta<br>8h às 12h e 14h às 18h</p>
+    <p>Sábados<br>plantão agendado</p>
+  </div>
+  <div class="bi"><img class="b2" src="gabriela.webp" alt="Detalhe da renda da blusa branca da médica"></div>
+</section>
+
+<!-- DÚVIDAS -->
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="r" style="color:#fff">Dúvidas antes de agendar</h2>
+      <div class="ctrl"><button type="button" id="prev" aria-label="Pergunta anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" id="next" aria-label="Próxima pergunta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Perguntas frequentes; use as setas do teclado para navegar"></div>
+    <div class="fend r">
+      <p>Ficou com alguma dúvida sobre o agendamento?</p>
+      <a class="btn light" data-wa href="#contato">FALAR NO WHATSAPP</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="cont" id="contato">
+  <div class="wrap">
+    <h2 class="r" style="margin-bottom:40px">Atendimento e horários</h2>
+    <div class="c2">
+      <figure class="map r" style="margin:0">
+        <svg viewBox="0 0 560 400" role="img" aria-label="Mapa ilustrativo com um pino em Açailândia, Maranhão">
+          <rect width="560" height="400" fill="#F4EDF1"/>
+          <path d="M-20 300 C 120 250, 200 340, 330 290 S 520 230, 600 260" fill="none" stroke="#E4D2DC" stroke-width="26"/>
+          <g fill="#EADCE4">
+            <rect x="40" y="40" width="110" height="80" rx="3"/><rect x="170" y="40" width="90" height="80" rx="3"/><rect x="300" y="30" width="120" height="90" rx="3"/><rect x="440" y="40" width="90" height="80" rx="3"/>
+            <rect x="40" y="150" width="110" height="80" rx="3"/><rect x="170" y="150" width="90" height="70" rx="3"/><rect x="440" y="150" width="90" height="70" rx="3"/>
+          </g>
+          <rect x="300" y="150" width="120" height="70" rx="3" fill="#E2CFDA"/>
+          <g stroke="#fff" stroke-linecap="round">
+            <path d="M0 135 H560" stroke-width="12"/><path d="M280 0 V400" stroke-width="12"/>
+            <path d="M160 0 V250" stroke-width="6"/><path d="M430 0 V250" stroke-width="6"/><path d="M0 240 H560" stroke-width="6"/>
+          </g>
+          <text x="292" y="128" font-family="Poppins, sans-serif" font-size="10" fill="#8C7A88" transform="rotate(-90 292 128)">Av. Des. Tácito de Caldas</text>
+          <g transform="translate(330 168)">
+            <ellipse cx="0" cy="34" rx="14" ry="4" fill="rgba(46,35,51,.18)"/>
+            <path d="M0 34 C -4 22, -20 10, -20 -6 A 20 20 0 1 1 20 -6 C 20 10, 4 22, 0 34 Z" fill="#96627F"/>
+            <circle cx="0" cy="-6" r="7" fill="#fff"/>
+          </g>
+          <g transform="translate(358 120)">
+            <rect width="170" height="54" rx="3" fill="#2E2333"/>
+            <text x="14" y="24" font-family="Cormorant Garamond, serif" font-size="19" fill="#fff">Açailândia/MA</text>
+            <text x="14" y="42" font-family="Poppins, sans-serif" font-size="10.5" fill="#D9B3C6">MedClinic São Lucas · Centro</text>
+          </g>
+        </svg>
+      </figure>
+      <div class="info r" style="--d:.1s">
+        <dl>
+          <div><dt>Onde atendo</dt><dd>MedClinic São Lucas, 1º andar<br>Av. Desembargador Tácito de Caldas, 142, Centro, Açailândia/MA<br><a href="https://share.google/Nq5WHGLfnuOY9W4P7" target="_blank" rel="noopener">Abrir no mapa</a></dd></div>
+          <div><dt>Horários</dt><dd>Segunda a sexta, 8h às 12h e 14h às 18h<br>Sábados: plantão agendado</dd></div>
+          <div><dt>Pagamento</dt><dd>Particular (Pix, cartão ou dinheiro), com nota e relatório para reembolso do plano</dd></div>
+        </dl>
+        <div class="lk">
+          <a data-wa href="#contato"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.5-4A8 8 0 1 1 9 19.5z"/></svg>WhatsApp (99) 99209-9826</a>
+          <a href="https://www.instagram.com/ped.gabrielalara" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r=".6" fill="currentColor"/></svg>@ped.gabrielalara</a>
+        </div>
+        <p class="alert">Atendimento agendado, não é para urgências. Crianças já acompanhadas podem pedir encaixe para quadros leves, dentro do horário. Em caso de urgência ou emergência, procure o pronto-socorro mais próximo ou ligue 192 (SAMU).</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fid"><img src="gabriela.webp" alt=""><span><b>Dra. Gabriela Lara</b>Pediatra e neonatologista · CRM-MA 7773 · RQE 5632/6808<br>© 2026</span></div>
+    <div class="soc">
+      <a data-wa href="#contato" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.5-4A8 8 0 1 1 9 19.5z"/></svg></a>
+      <a href="https://www.instagram.com/ped.gabrielalara" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/></svg></a>
+      <button type="button" id="openRec">Área da recepção</button>
+    </div>
+  </div>
+</footer>
+
+<!-- ÁREA DA RECEPÇÃO -->
+<dialog id="rec" aria-label="Área da recepção">
+  <div class="dh"><h2>Recepção</h2><button class="x" type="button" id="closeRec" aria-label="Fechar">×</button></div>
+  <div class="db" id="lock">
+    <p class="muted">Acesso da equipe. Digite a senha da clínica.</p>
+    <label>Senha<input id="pin" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label>
+    <p class="err" id="pinErr" hidden>Senha incorreta. Tente de novo.</p>
+    <button class="btn" type="button" id="enter">ENTRAR</button>
+  </div>
+  <div class="db" id="tools" hidden>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-t="conf">Confirmar horário</button>
+      <button type="button" role="tab" aria-selected="false" data-t="guia">Orientações por fase</button>
+    </div>
+    <div id="t-conf" class="db" style="padding:0">
+      <div class="g2">
+        <label>Responsável<input id="cResp" placeholder="Juliana"></label>
+        <label>Criança<input id="cKid" placeholder="Helena"></label>
+        <label>WhatsApp da família<input id="cTel" inputmode="tel" placeholder="(99) 9 0000-0000"></label>
+        <label>Dia e horário<input id="cWhen" placeholder="terça, 18/12, às 9h"></label>
+      </div>
+      <div class="msg" id="cMsg"></div>
+      <a class="btn" id="cSend" href="#" target="_blank" rel="noopener">ENVIAR CONFIRMAÇÃO</a>
+    </div>
+    <div id="t-guia" class="db" style="padding:0" hidden>
+      <div class="g2">
+        <label>Fase<select id="gPh"></select></label>
+        <label>WhatsApp da família<input id="gTel" inputmode="tel" placeholder="(99) 9 0000-0000"></label>
+        <label>Nome da criança<input id="gKid" placeholder="Miguel"></label>
+        <label>Observação da Dra. (opcional)<input id="gNote" placeholder="manter vitamina D"></label>
+      </div>
+      <div class="msg" id="gMsg"></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" id="gSend" href="#" target="_blank" rel="noopener">ENVIAR NO WHATSAPP</a><button class="btn line" type="button" id="gCopy">COPIAR</button></div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{
+  /* ===== Configuração única do WhatsApp ===== */
+  const WA = {
+    num: '5599992099826',
+    msg: 'Olá! Gostaria de agendar uma consulta para meu filho com a Dra. Gabriela Lara.'
+  };
+  const waLink = (t, n) => 'https://wa.me/' + (n || WA.num) + '?text=' + encodeURIComponent(t);
+  document.querySelectorAll('[data-wa]').forEach(a => { a.href = waLink(WA.msg); a.target = '_blank'; a.rel = 'noopener'; });
+
+  /* ===== Conteúdo em listas ===== */
+  const chips = ['Consultas de rotina e crescimento', 'Primeira consulta do recém-nascido', 'Febre, tosse e resfriado', 'Alergias de pele', 'Dor de barriga e intestino', 'Conversa para gestantes no fim da gravidez', 'Encaixe para quadros leves'];
+  const ic = {
+    ouvir: 'M4 20l1.5-4A8 8 0 1 1 9 19.5z',
+    clara: 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z',
+    fase: 'M12 21v-8M12 13c0-4 3-7 8-7 0 4-3 7-8 7zM12 13c0-3-2-5-6-5 0 3 2 5 6 5z',
+    perto: 'M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11zM12 7.5a2.5 2.5 0 1 0 0 5a2.5 2.5 0 1 0 0-5z'
+  };
+  const pilares = [
+    ['ouvir', 'Tempo para ouvir', 'A consulta começa pela conversa. Você conta tudo, sem pressa.'],
+    ['clara', 'Explicação clara', 'Explico o que vi no exame e o que fazer em casa, em palavras simples.'],
+    ['fase', 'Acompanhamento por fase', 'Do recém-nascido à infância, cada fase com suas consultas de rotina.'],
+    ['perto', 'Fácil de chegar', 'No centro de Açailândia, com acesso para carrinho e fraldário.']
+  ];
+  const etapas = [
+    ['Agendamento', 'Chame no WhatsApp e escolha o dia e o período: manhã, tarde ou plantão de sábado.'],
+    ['Chegada', 'MedClinic São Lucas, 1º andar. Há acesso para carrinho e fraldário.'],
+    ['Consulta', 'Conversa, exame completo e tempo para as suas perguntas. Pode amamentar na sala.'],
+    ['Depois', 'Você sai sabendo o que fazer em casa e quando voltar. Se pedir, sai com nota e relatório para o reembolso.']
+  ];
+  const levar = ['Caderneta da Criança, com as vacinas', 'Resumo de alta da maternidade, na primeira consulta', 'Resultados dos testes do pezinho, olhinho, orelhinha e coraçãozinho', 'Exames recentes, se tiver', 'Uma muda de roupa e fraldas', 'Suas dúvidas anotadas no celular'];
+  const duvidas = [
+    ['Quem pode agendar?', 'Mãe, pai ou responsável pela criança, pelo WhatsApp (99) 99209-9826.'],
+    ['Como funciona o atendimento?', 'É presencial, no consultório da MedClinic São Lucas, com hora marcada: segunda a sexta, das 8h às 12h e das 14h às 18h. Aos sábados há plantão agendado.'],
+    ['É particular ou aceita convênio?', 'É particular, com Pix, cartão ou dinheiro. Emitimos nota e relatório para você pedir reembolso ao seu plano, como Bradesco Saúde, SulAmérica, Unimed, Amil e Cassi.'],
+    ['Como remarcar ou cancelar?', 'Pelo mesmo WhatsApp. Avise assim que souber, para o horário ficar livre para outra família.'],
+    ['Pode passar receita ou atestado sem consulta?', 'Não. Receitas e atestados dependem da avaliação da criança na consulta.'],
+    ['Posso tirar dúvidas de saúde pelo WhatsApp?', 'O WhatsApp é só para agendamento. As perguntas sobre a saúde do seu filho são respondidas na consulta, com a criança examinada.'],
+    ['Atende urgências?', 'O atendimento é agendado. Crianças já acompanhadas podem pedir encaixe para quadros leves, dentro do horário. Em urgências, procure o pronto-socorro ou ligue 192 (SAMU).'],
+    ['Quando fazer a primeira consulta do bebê?', 'Entre 7 e 15 dias de vida. Depois, a consulta de rotina é mensal até os 6 meses.']
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const svg = d => '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>';
+
+  document.getElementById('chips').innerHTML = chips.map((c, i) => '<li class="r" style="--d:' + (i * .06).toFixed(2) + 's">' + esc(c) + '</li>').join('');
+  document.getElementById('pil').innerHTML = pilares.map((p, i) => '<div class="r" style="--d:' + (i * .1) + 's">' + svg(ic[p[0]]) + '<h3>' + esc(p[1]) + '</h3><p>' + esc(p[2]) + '</p></div>').join('');
+  document.getElementById('steps').innerHTML = etapas.map((e, i) => '<li class="r" style="--d:' + (i * .1) + 's"><small>Etapa ' + (i + 1) + ' de 4</small><h3>' + esc(e[0]) + '</h3><p>' + esc(e[1]) + '</p></li>').join('');
+  document.getElementById('levar').innerHTML = levar.map(l => '<li>' + esc(l) + '</li>').join('');
+  const rail = document.getElementById('rail');
+  rail.innerHTML = duvidas.map(q => '<article class="q"><h3>' + esc(q[0]) + '</h3><p>' + esc(q[1]) + '</p></article>').join('');
+
+  /* ===== Carrossel das dúvidas ===== */
+  const step = dir => { const card = rail.querySelector('.q'); if (!card) return; rail.scrollBy({ left: dir * (card.getBoundingClientRect().width + 18), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+  document.getElementById('prev').addEventListener('click', () => step(-1));
+  document.getElementById('next').addEventListener('click', () => step(1));
+  rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); step(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); } });
+
+  /* ===== Barra fixa: transparente no topo, escura ao rolar ===== */
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('on', scrollY > 40);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* ===== Surgir ao rolar ===== */
+  const els = document.querySelectorAll('.r, .oval');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(list => list.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+    els.forEach(el => io.observe(el));
+  } else els.forEach(el => el.classList.add('in'));
+
+  /* ===== Área da recepção (senha de teste: definida abaixo) ===== */
+  const PIN = '0000';
+  const $ = id => document.getElementById(id);
+  const dlg = $('rec');
+  $('openRec').addEventListener('click', () => { dlg.showModal(); $('pin').focus(); });
+  $('closeRec').addEventListener('click', () => dlg.close());
+  const tryPin = () => { if ($('pin').value === PIN) { $('lock').hidden = true; $('tools').hidden = false; $('pin').value = ''; } else { $('pinErr').hidden = false; } };
+  $('enter').addEventListener('click', tryPin);
+  $('pin').addEventListener('keydown', e => { $('pinErr').hidden = true; if (e.key === 'Enter') tryPin(); });
+  dlg.querySelectorAll('[data-t]').forEach(b => b.addEventListener('click', () => {
+    dlg.querySelectorAll('[data-t]').forEach(x => x.setAttribute('aria-selected', String(x === b)));
+    $('t-conf').hidden = b.dataset.t !== 'conf'; $('t-guia').hidden = b.dataset.t !== 'guia';
+  }));
+  const num = t => { const d = (t || '').replace(/\D/g, ''); return d ? (d.length <= 11 ? '55' + d : d) : WA.num; };
+  const first = s => (s || '').trim().split(' ')[0];
+  const upConf = () => {
+    const m = 'Olá' + (first($('cResp').value) ? ', ' + first($('cResp').value) : '') + '! Aqui é da recepção da Dra. Gabriela Lara.\n\nConfirmamos a consulta' + ($('cKid').value.trim() ? ' de ' + first($('cKid').value) : '') + ($('cWhen').value.trim() ? ' para ' + $('cWhen').value.trim() : '') + '.\n\nMedClinic São Lucas, 1º andar\nAv. Des. Tácito de Caldas, 142, Centro\n\nLeve a Caderneta da Criança. Para remarcar, é só responder esta mensagem.';
+    $('cMsg').textContent = m; $('cSend').href = waLink(m, num($('cTel').value));
+  };
+  const fases = [
+    ['Recém-nascido (0 a 28 dias)', ['Aleitamento materno em livre demanda', 'Dormir de barriga para cima, em colchão firme', 'Testes do pezinho, olhinho, orelhinha e coraçãozinho'], 'Febre a partir de 37,8 °C, dificuldade para mamar ou pele muito amarelada.', 'Puericultura com 1 mês'],
+    ['1 a 6 meses', ['Só leite materno até os 6 meses, sem água nem chá', 'Vitamina D desde a primeira semana', 'Um tempinho de bruços por dia, com supervisão'], 'Não firma a cabeça, não sorri ou não acompanha objetos com o olhar.', 'Puericultura mensal'],
+    ['6 a 12 meses', ['Introdução alimentar a partir dos 6 meses', 'Comida de verdade e água entre as refeições', 'Sem açúcar, mel ou suco antes dos 2 anos'], 'Engasgo com lábios roxos ou inchaço na pele depois de um alimento novo.', 'Puericultura a cada 3 meses'],
+    ['1 a 3 anos', ['Nenhuma tela antes dos 2 anos', 'Rotina de sono previsível', 'Desfralde quando a criança mostrar que está pronta'], 'Não anda sozinha depois dos 18 meses ou não atende pelo nome.', 'Puericultura a cada 6 meses']
+  ];
+  $('gPh').innerHTML = fases.map((f, i) => '<option value="' + i + '">' + esc(f[0]) + '</option>').join('');
+  const gText = () => {
+    const f = fases[+$('gPh').value || 0];
+    return 'Olá! Aqui é a Dra. Gabriela Lara.\n\nOrientações para a fase de ' + (first($('gKid').value) || 'seu filho') + ' (' + f[0] + '):\n\nCOMO CUIDAR\n' + f[1].map(x => '- ' + x).join('\n') + '\n\nFALE COMIGO SE\n' + f[2] + '\n\nPRÓXIMA CONSULTA\n' + f[3] + ($('gNote').value.trim() ? '\n\nOBSERVAÇÃO\n' + $('gNote').value.trim() : '') + '\n\nDra. Gabriela Lara · CRM-MA 7773';
+  };
+  const upGuia = () => { const m = gText(); $('gMsg').textContent = m; $('gSend').href = waLink(m, num($('gTel').value)); $('gCopy').textContent = 'COPIAR'; };
+  ['cResp', 'cKid', 'cTel', 'cWhen'].forEach(id => $(id).addEventListener('input', upConf));
+  ['gPh', 'gTel', 'gKid', 'gNote'].forEach(id => $(id).addEventListener('input', upGuia));
+  $('gPh').addEventListener('change', upGuia);
+  $('gCopy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(gText()); $('gCopy').textContent = 'COPIADO'; } catch (e) { $('gCopy').textContent = 'NÃO FOI POSSÍVEL COPIAR'; } });
+  upConf(); upGuia();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
